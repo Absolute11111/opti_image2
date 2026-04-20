@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "opti_image": {
+      "commandName": "Project",
+      "commandLineArgs": "images output",
+      "workingDirectory": "$(ProjectDir)",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
